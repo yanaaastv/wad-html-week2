@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAD DEMO</title>
+</head>
+<style>
+    th, td {
+      border-style: solid;
+      border-radius: 2px;
+      border-color: #4a0266;
+    }
+    </style>
+<body style="background-color:rgb(239, 211, 250);"></body>
+<body>
+    <h1>Student Registration Portal</h1>
+    <p>Review the available courses in the table below, then complete the registration form.</p>
+
+    <h2>Available Courses</h2>
+
+    <table border="1" width="100%">
+        </style>
+        <caption>
+            Computer Science Department Courses -  A.Y. 2026 
+        </caption>
+        
+        <tr>
+            <th rowspan="2">Course Code</th>
+            <th rowspan="2">Course Name</th>
+            <th colspan="2">Schedule</th>
+        </tr>
+        <tr>
+            <th>Date</th>
+            <th>Time</th>
+        </tr>
+        <tr>
+            <td>CS101</td>
+            <td>Introduction to Programming</td>
+            <td>Mon&Tue</td>
+            <td>9:00-11:00 AM</td>
+        </tr>
+        <tr>
+            <td>CS102</td>
+            <td>Database Management</td>
+            <td>Wed</td>
+            <td>11:00-1:00 PM</td>
+        </tr>
+        <tr>
+            <td>CS103</td>
+            <td>Fundamentals</td>
+            <td rowspan="2">Fri</td>
+            <td>8:00-11:00 AM</td>
+        <tr>
+            <td>CS104</td>
+            <td>Data Structure Algorithm</td>
+            <td>10:00-1:00 PM</td>
+        </tr>
+    </table>
+    <form action="./submitted.html" method="post">
+        <fieldset>
+            <legend>
+                <h2>Registration Form</h2>
+            </legend>
+
+            <label for="name">Full Name</label>
+            <input 
+                id="name" 
+                name="name" 
+                type="name" 
+                placeholder="Lname, Fname, M.I."
+            />
+
+            <br />
+            <br />
+
+            <label for="email">Email Address</label>
+            <input 
+            type="email"
+            id="email"
+            name="email"
+            placeholder="email@example.com"
+            required
+            />
+
+            <p>Year Level</p>
+            <input type="radio" name="year" id="first" value="1st Year" required>
+            <label for="first">First Year</label><br />
+            <input type="radio" name="year" id="first" value="1st Year">
+            <label for="second">Second Year</label><br />
+            <input type="radio" name="year" id="second" value="1st Year">
+            <label for="third">Third Year</label><br />
+            <input type="radio" name="year" id="third" value="1st Year">
+            <label for="fourth">Fourth Year</label><br />
+
+            <p>Preferred Study Mode: (optional)</p>
+            <input type="checkbox" name="online" id="mode" value="Online">
+            <label for="online">Online</label><br />
+            <input type="checkbox" name="onsite" id="mode" value="On-site">
+            <label for="onsite">Onsite</label><br />
+
+            <br />
+
+            <label for="course">Select Course:</label>
+            <select name="name" id="course">
+                <option value="">--Choose a Course--</option>
+                <option value="CS101">CS101 - Introduction to Programming</option>></option>
+                <option value="CS102">CS102 - Database Management</option>></option>
+                <option value="CS103">CS103 - Fundamentals</option>></option>
+                <option value="CS104">CS104 - Data Structure Algorithm</option>></option>
+            </select>
+
+            <br />
+            <br />
+
+            <label for="comment">Additional Note:</label> <br />
+            <textarea 
+            name="comment" 
+            id="comment"
+            rows="4"
+            cols="40"
+            placeholder="Enter any additional requests or notes...."></textarea>
+
+            <br />
+            <br />
+             
+            <button type="submit">Register</button>
+            <button type="reset">Clear Form</button>
+        </fieldset>
+    </form>
+</body>
+</html>
